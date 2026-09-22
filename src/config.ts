@@ -27,7 +27,14 @@ export type ModuleConfig = {
 
 /** Parse the connection TCP port. Empty or out of range is invalid. */
 export function parseTcpPort(value: unknown): number | undefined {
-	const n = typeof value === 'number' ? value : Number(String(value ?? '').trim())
+	let n: number
+	if (typeof value === 'number') {
+		n = value
+	} else if (typeof value === 'string') {
+		n = Number(value.trim())
+	} else {
+		return undefined
+	}
 	if (!Number.isInteger(n) || n < 1 || n > 65535) return undefined
 	return n
 }
