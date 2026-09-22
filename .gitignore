@@ -1,0 +1,36 @@
+node_modules/
+package-lock.json
+/pkg
+/*.tgz
+/dist
+DEBUG-*
+/.yarn
+/.vscode
+
+# Private spec documents and extracts — never publish
+*.pdf
+*.xlsx
+*.xls
+*.xlsm
+_pdf_*
+VistaEmber*
+
+# Local-only notes / chat exports — never publish
+SESSION-HANDOFF.md
+CHAT-TRANSCRIPT*
+*.jsonl
+git-now.txt
+
+# Local probe / build dumps — never publish
+PROBE_*
+probe-*
+_*.txt
+ember-probe-result.txt
+ROOT_MATCH.txt
+build-*.txt
+tsc-out.txt
+hex-check-out.txt
+c1-hex-only.txt
+line-*.txt
+npm-build-*.txt
+shell-summary.txt

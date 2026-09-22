@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "generic-ember",
+	"name": "generic-ember",
+	"shortname": "ember",
+	"description": "Generic Ember client (legacy Glow over TCP) — not Ember+",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-generic-ember.git",
+	"bugs": "https://github.com/bitfocus/companion-module-generic-ember/issues",
+	"maintainers": [
+		{
+			"name": "SM0VXI"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Generic",
+	"products": ["Ember"],
+	"keywords": ["ember", "glow"]
+}
